@@ -72,6 +72,10 @@ Nourish is a virtual nutrition-counseling telehealth platform that connects pati
 
 Everything profiled for Nourish is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/nourish/](https://apis.io/providers/nourish/)** — or go straight to one of the APIs or properties below.
 
+### APIs (1)
+
+- [Nourish API](https://apis.io/apis/nourish/nourish-api/) — No public developer API is offered; documentation site at dev.nourish.com
+
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
